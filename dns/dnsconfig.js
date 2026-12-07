@@ -42,7 +42,7 @@ D("hackebein.dev", REG_OVH, DnsProvider(DSP_CF),
     CNAME("www", "hackebein.github.io."),
 
     // vpm.hackebein.dev
-    CNAME("vpm", "hackebein.github.io."),
+    A("vpm", "192.0.2.0", CF_PROXY_ON),
 
     // vpmm.hackebein.dev redirect to vpmm.dev
     A("vpmm", "192.0.2.1", CF_PROXY_ON),
