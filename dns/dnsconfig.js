@@ -41,8 +41,9 @@ D("hackebein.dev", REG_OVH, DnsProvider(DSP_CF),
     //GITHUB_PAGES_IPV6S.map(function(ip) { return AAAA("www", ip); }),
     CNAME("www", "hackebein.github.io."),
 
-    // vpm.hackebein.dev
-    A("vpm", "192.0.2.0", CF_PROXY_ON),
+    // Managed VPMM listing and Account ownership proof.
+    CNAME("vpm", "listings.vpmm.dev.", TTL(120)),
+    TXT("_vpmm.vpm", "vpmm-site=9b9bedf7-3695-494f-9c4b-1a1e78f564e1", TTL(120)),
 
     // vpmm.hackebein.dev redirect to vpmm.dev
     A("vpmm", "192.0.2.1", CF_PROXY_ON),
